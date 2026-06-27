@@ -20,6 +20,6 @@ curl -fsSL https://mctop.org/install | sh
 
 **repos**
 
-- [`mctop`](https://github.com/mctop-org/mctop) — the cli: explore, call, and test any MCP server
-- [`mctop.org`](https://github.com/mctop-org/mctop.org) — the website
-- [`homebrew-tap`](https://github.com/mctop-org/homebrew-tap) — `brew install mctop-org/tap/mctop`
+- [`mctop`](https://github.com/mctop-org/mctop): the cli, explore / call / test any MCP server
+- [`mctop.org`](https://github.com/mctop-org/mctop.org): the website
+- [`homebrew-tap`](https://github.com/mctop-org/homebrew-tap): `brew install mctop-org/tap/mctop`
